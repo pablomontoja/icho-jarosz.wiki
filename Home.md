@@ -1,0 +1,3 @@
+# Wyniki wstępnych obliczeń
+## 2N2OBn
+![2N2OBn](https://github.com/pablomontoja/icho-jarosz/images/2N2OBn.png)
