@@ -3,7 +3,7 @@
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
 
-[wyniki](https://github.com/pablomontoja/icho-jarosz/blob/master/3NBn.ipynb)
+[wyniki](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/3NBn.ipynb)
 
 ## 2N2OBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/2N2OBn.png)  
