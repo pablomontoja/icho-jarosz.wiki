@@ -7,6 +7,9 @@
 4. Optymalizacja DFT (konformery z punktu 2 i 3, które są < 22 kJ/mol)
 5. Obliczenia częstości (Termochemistry) oraz Counterpoise Corrected Energy
 
+## Sacharoza
+[wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza_wB97XD.ipynb)
+
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
 
