@@ -11,6 +11,8 @@
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/sacharoza.png) 
 
 [wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza_wB97XD.ipynb)
+* R-enatiomer dG<sub>bind</sub> = -32.5518 kcal/mol
+* S-enatiomer dG<sub>bind</sub> = -33.2903 kcal/mol
 
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
