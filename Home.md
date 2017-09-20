@@ -8,6 +8,8 @@
 5. Obliczenia częstości (Termochemistry) oraz Counterpoise Corrected Energy
 
 ## Sacharoza
+![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/sacharoza.png) 
+
 [wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza_wB97XD.ipynb)
 
 ## 3NBn
