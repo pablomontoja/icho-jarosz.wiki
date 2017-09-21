@@ -35,8 +35,8 @@
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/2N2OBn.png)  
 
 [wyniki m052x](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/2N2OBn.ipynb)
-* R-enatiomer dG<sub>bind</sub> = -53.2941 kcal/mol
-* S-enatiomer dG<sub>bind</sub> = -54.0317 kcal/mol
+* R-enatiomer &#916;G<sub>bind</sub> = -53.2941 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -54.0317 kcal/mol
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9863**
 
