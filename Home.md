@@ -1,7 +1,7 @@
 # Wyniki wstępnych obliczeń
 
 ## Metodologia
-1. Poszukiwanie konformerów (Schrodinger: finalnie na tym etapie 100-200 sztuk)
+1. Poszukiwanie konformerów (Schrodinger: finalnie na tym etapie 200-500 sztuk)
 2. Optymalizacja PM7 (MOPAC2016)
 3. Inwersja konfiguracji dla najtrwalszych konformerów i optymalizacja (PM7)
 4. Optymalizacja DFT (konformery z punktu 2 i 3, które są < 22 kJ/mol)
