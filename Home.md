@@ -16,6 +16,12 @@
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9778**
 
+* wyniki wB97XD CP SP
+* R-enatiomer &#916;G<sub>bind</sub> = -27.1259 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -27.8328 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9746**
+
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
 
