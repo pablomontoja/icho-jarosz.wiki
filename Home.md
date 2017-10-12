@@ -16,7 +16,8 @@
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9778**
 
-* wyniki wB97XD CP SP
+
+<b>wyniki wB97XD CP SP</b>
 * R-enatiomer &#916;G<sub>bind</sub> = -27.1259 kcal/mol
 * S-enatiomer &#916;G<sub>bind</sub> = -27.8328 kcal/mol
 
