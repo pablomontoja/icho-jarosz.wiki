@@ -55,3 +55,5 @@
 
 ## Kryptand Kowalskiego
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/kryptand_kowalskiego.png)
+
+[wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/kryptand_kowalskiego_wB97XD.ipynb)
