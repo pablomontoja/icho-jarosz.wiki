@@ -53,5 +53,5 @@
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9720**
 
-## 2N2OBn
+## Kryptand Kowalskiego
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/kryptand_kowalskiego.png)
