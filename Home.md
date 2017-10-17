@@ -52,3 +52,6 @@
 * S-enatiomer &#916;G<sub>bind</sub> = -64.6472 kcal/mol
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9720**
+
+## 2N2OBn
+![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/kryptand_kowalskiego.png)
