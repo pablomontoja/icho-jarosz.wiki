@@ -45,13 +45,15 @@
 ## 2N2OBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/2N2OBn.png)  
 
-[wyniki m052x](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/2N2OBn.ipynb)
-* R-enatiomer &#916;G<sub>bind</sub> = -53.2941 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -54.0317 kcal/mol
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/2N2OBn_wB97XD.ipynb)
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9863**
+<b>wyniki wB97XD</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -70,1471 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -71,6891 kcal/mol
 
-[wyniki wB97XD CP SP](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/2N2OBn_wB97XD.ipynb)
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9785**
+
+<b>wyniki wB97XD CP SP</b>
 * R-enatiomer &#916;G<sub>bind</sub> = -62.8344 kcal/mol
 * S-enatiomer &#916;G<sub>bind</sub> = -64.6472 kcal/mol
 
