@@ -3,7 +3,8 @@
 ## Metodologia
 1. Poszukiwanie konformerów (Schrodinger: finalnie na tym etapie 200-500 sztuk)
 2. Optymalizacja PM7 (MOPAC2016)
-3. Inwersja konfiguracji dla najtrwalszych konformerów i optymalizacja (PM7)
+3a. Inwersja konfiguracji dla najtrwalszych konformerów i optymalizacja (PM7)
+3b. Dla najtrwalszych konformerów poszukiwanie konformerów za pomocą FullMonte 
 4. Optymalizacja DFT (konformery z punktu 2 i 3, które są < 22 kJ/mol)
 5. Obliczenia częstości (Termochemistry) oraz Counterpoise Corrected Energy
 
