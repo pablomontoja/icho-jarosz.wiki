@@ -10,7 +10,8 @@
 ## Sacharoza
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/sacharoza.png) 
 
-[wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza_wB97XD.ipynb)
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza_wB97XD.ipynb)
+<b>wyniki wB97XD</b>
 * R-enatiomer &#916;G<sub>bind</sub> = -32.5518 kcal/mol
 * S-enatiomer &#916;G<sub>bind</sub> = -33.2903 kcal/mol
 
@@ -26,13 +27,14 @@
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
 
-[wyniki m052x](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/3NBn.ipynb)
-* R-enatiomer &#916;G<sub>bind</sub> = -50.7588 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -51.8662 kcal/mol
+[geometrie wB97XD ](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/3NBn_wB97XD.ipynb)
+<b>wyniki wB97XD</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -64.1911 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -61.6445 kcal/mol
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.97865**
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0413**
 
-[wyniki wB97XD CP SP](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/3NBn_wB97XD.ipynb)
+<b>wyniki wB97XD CP SP</b>
 * R-enatiomer &#916;G<sub>bind</sub> = -55.5646 kcal/mol
 * S-enatiomer &#916;G<sub>bind</sub> = -56.5643 kcal/mol
 
