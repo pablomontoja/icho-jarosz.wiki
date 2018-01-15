@@ -62,7 +62,9 @@
 ## Kryptand Kowalskiego
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/kryptand_kowalskiego.png)
 
-[wyniki wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/kryptand_kowalskiego_wB97XD.ipynb)
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/kryptand_kowalskiego_wB97XD.ipynb)
+
+<b>wyniki wB97XD</b>
 * R-enatiomer &#916;G<sub>bind</sub> = -59.7864 kcal/mol
 * S-enatiomer &#916;G<sub>bind</sub> = -55.0576 kcal/mol
 
