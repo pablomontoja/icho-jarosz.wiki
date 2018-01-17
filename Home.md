@@ -59,6 +59,23 @@
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9720**
 
+## 2ONPy2Me
+![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/2ONPy2Me.png)
+
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/2ONPy2Me_wB97XD.ipynb)
+
+<b>wyniki wB97XD</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -53.4450 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -56.6235 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9439**
+
+<b>wyniki wB97XD CP SP</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -45.4467 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -48.8726 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9299**
+
 ## Kryptand Kowalskiego
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/kryptand_kowalskiego.png)
 
