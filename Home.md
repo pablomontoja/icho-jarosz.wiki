@@ -166,3 +166,30 @@
 * S-enatiomer &#916;G<sub>bind</sub> = -54.2730 kcal/mol
 
 **lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9645**
+
+
+
+
+
+
+
+
+
+
+
+## Kryptand ps200
+![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/ps200.png)
+
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/ps200_wB97XD.ipynb)
+
+<b>wyniki wB97XD</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -54.5006 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -53.5397 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0179**
+
+<b>wyniki wB97XD CP SP</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -46.5228 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -45.2992 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0270**
