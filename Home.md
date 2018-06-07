@@ -66,16 +66,16 @@
 [geometrie wB97XD ](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/3NBn_wB97XD.ipynb)
 
 <b>wyniki wB97XD</b>
-* R-enatiomer &#916;G<sub>bind</sub> = -64.1911 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -61.6445 kcal/mol
+* R-enatiomer &#916;G<sub>bind</sub> = -66.1972 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -68.5352 kcal/mol
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0413**
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0,9659**
 
 <b>wyniki wB97XD CP SP</b>
-* R-enatiomer &#916;G<sub>bind</sub> = -55.5646 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -56.5643 kcal/mol
+* R-enatiomer &#916;G<sub>bind</sub> = -58,8408 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -60,9610 kcal/mol
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9823**
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9656**
 
 ## 2N2OBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/2N2OBn.png)  
