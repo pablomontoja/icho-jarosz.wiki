@@ -31,17 +31,17 @@
 [geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/sacharoza5Bn_wB97XD.ipynb)
 
 <b>wyniki wB97XD</b>
-* R-enatiomer &#916;G<sub>bind</sub> = -40.4112 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -42.5773 kcal/mol
+* R-enatiomer &#916;G<sub>bind</sub> = -42.3347 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -42.5716 kcal/mol
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9491**
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9944**
 
 
 <b>wyniki wB97XD CP SP</b>
-* R-enatiomer &#916;G<sub>bind</sub> = -34.2418 kcal/mol
-* S-enatiomer &#916;G<sub>bind</sub> = -36.0750 kcal/mol
+* R-enatiomer &#916;G<sub>bind</sub> = -35.8373 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -36.0701 kcal/mol
 
-**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9492**
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 0.9935**
 
 ## 3NBn
 ![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/3NBn.png)  
