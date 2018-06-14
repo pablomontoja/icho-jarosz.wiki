@@ -156,6 +156,27 @@
 
 
 
+## Kryptand ps199
+![](https://github.com/pablomontoja/icho-jarosz/blob/master/images/ps199.png)
+
+[geometrie wB97XD](http://nbviewer.jupyter.org/github/pablomontoja/icho-jarosz/blob/master/ps199_wB97XD.ipynb)
+
+<b>wyniki wB97XD</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -50.5205 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -50.0834 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0087**
+
+<b>wyniki wB97XD CP SP</b>
+* R-enatiomer &#916;G<sub>bind</sub> = -42.9309 kcal/mol
+* S-enatiomer &#916;G<sub>bind</sub> = -41.7564 kcal/mol
+
+**lnK<sub>R</sub>/lnK<sub>S</sub> = 1.0281**
+
+
+
+
+
 
 
 
